@@ -1,0 +1,22 @@
+[project]
+name = "noobsed"
+version = "0.1.0"
+description = "NOOB-SED: A hybrid Rust/Python SED modeling framework"
+requires-python = ">=3.13"
+dependencies = [
+    "noobuild",
+]
+
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+noobuild = { workspace = true, editable = true }
+
+[dependency-groups]
+dev = [
+    "h5py>=3.15.1",
+    "jupyterlab>=4.5.2",
+    "matplotlib>=3.10.8",
+    "patchelf>=0.17.2.4",
+]

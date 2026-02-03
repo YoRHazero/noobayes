@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "packages/noobuild",
+    # "packages/nooband",
+    # "packages/noobayes",
+]
+resolver = "2"
